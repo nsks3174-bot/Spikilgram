@@ -142,6 +142,63 @@ body{background:#0b141e}
 .gift-check{display:flex;align-items:center;gap:9px;padding:9px;background:#1a2936;border-radius:10px;margin:6px 0;font-size:13px}
 .gift-check input{accent-color:#3390ec;width:18px;height:18px}
 .gift-stat{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line);font-size:13px}
+
+/* Telegram Android reference layout pass */
+:root{--bg:#0e1621;--panel:#17212b;--panel2:#202b36;--panel3:#263442;--blue:#3390ec;--line:#253341;--muted:#8d9eae}
+body{background:#0e1621}
+#app{max-width:100%;background:#0e1621}
+.topbar{height:56px;padding:0 12px;gap:12px;background:#17212b;box-shadow:none;border:0}
+.brand{font-size:20px;font-weight:600;letter-spacing:0;gap:0}
+.brandmark{display:none}
+.topbar:before{content:"☰";font-size:23px;color:#a8b7c5;width:28px;display:grid;place-items:center}
+.iconbtn{color:#a8b7c5;width:42px;height:42px;font-size:23px}
+.view{inset:56px 0 64px}
+#view-chats{background:#0e1621}
+.searchwrap{padding:7px 10px 8px;background:#17212b}
+.search{height:38px;border-radius:9px;background:#242f3d;border:0;padding:0 11px;gap:8px}
+.search input{font-size:14px}
+.search .iconbtn{width:28px;height:28px}
+.folderbar{height:46px;padding:0 8px;gap:0;background:#17212b;border-bottom:1px solid #263442}
+.folder{height:46px;border-radius:0;padding:0 14px;background:transparent;border:0;color:#9eacb9;font-size:13px;font-weight:600;position:relative}
+.folder.active{background:transparent;color:#64b5ef;box-shadow:none;border:0}
+.folder.active:after{content:"";position:absolute;left:8px;right:8px;bottom:0;height:2px;border-radius:2px;background:#64b5ef}
+.chatrow{height:72px;padding:7px 12px;gap:10px}
+.chatrow .avatar{width:52px;height:52px;border:0;box-shadow:none}
+.chatinfo{border-bottom:1px solid #202b36;gap:4px}
+.chatname{font-size:16px;font-weight:600;color:#f5f7fa}
+.time{font-size:12px;color:#8293a3}
+.preview{font-size:14px;color:#8d9eae}
+.badgecount{min-width:20px;height:20px;background:#3390ec;box-shadow:none}
+.fab{right:16px;bottom:78px;width:54px;height:54px;border-radius:50%;background:#3390ec;box-shadow:0 3px 9px #0005}
+.bottomnav{height:62px;left:0;right:0;bottom:0;border:0;border-top:1px solid #263442;border-radius:0;background:#17212b;box-shadow:none;padding:0}
+.navitem{border-radius:0;background:transparent;font-size:11px;font-weight:500;gap:1px;color:#8495a5}
+.navitem .navico{font-size:21px}
+.navitem.active{background:transparent;color:#64b5ef}
+.navitem.active:before{content:"";position:absolute}
+.chatview{background:#0e1621}
+.chathead{height:56px;padding:0 7px;background:#17212b;border:0;box-shadow:0 1px 2px #0004}
+.chathead .avatar{width:40px;height:40px;border:0}
+.chatheadname{font-size:16px;font-weight:600}
+.chatstatus{font-size:12px;color:#8d9eae}
+.messages{background-color:#0e1621;background-image:radial-gradient(#253747 0.6px,transparent .6px);background-size:18px 18px;padding:12px 8px}
+.bubble{max-width:84%;padding:7px 9px 5px;border-radius:12px;background:#182533;border:0;box-shadow:none;font-size:15px}
+.bubble.mine{background:#2b5278;border-bottom-right-radius:4px}
+.composer{min-height:58px;background:#17212b;border:0;padding:6px 8px;gap:5px}
+.composebox{background:#242f3d;border:0;min-height:43px;border-radius:22px;padding:0 12px}
+.sendbtn{width:42px;height:42px;background:#3390ec;box-shadow:none}
+.attachbtn{height:42px;color:#9eacb9}
+.profilehero{background:#17212b;min-height:190px;padding:25px 17px 18px;align-items:flex-end}
+.profilehero .avatar{width:72px;height:72px}
+.settingsrow{background:#17212b;padding:15px 16px;border-bottom:1px solid #202b36}
+.settingsrow .sico{background:transparent;color:#64b5ef}
+.giftshophead{background:#17212b;padding:17px 14px 8px}
+.giftshop-title{font-size:22px;font-weight:650;letter-spacing:0}
+.giftshop-sub{font-size:13px}
+.gift-actions button{background:#202b36;border:0}
+.giftcard{border-radius:13px;box-shadow:none;background:#17212b;border:1px solid #263442}
+.giftart{border-radius:10px}
+.modal{background:#17212b;border:0}
+@media(min-width:650px){#app{max-width:520px;box-shadow:0 0 35px #0006}.view{max-width:520px}.chatview{max-width:520px;left:50%;transform:translateX(-50%);width:100%}}
 </style></head><body><div id="app">
 <div class="topbar" id="mainTop"><div class="brand"><span class="brandmark"><svg viewBox="0 0 48 48"><path d="M7 22.2 39.5 8.8c1.7-.7 3.2.4 2.6 2.5L33.8 39c-.6 1.9-2 2.3-3.6 1.2l-9-6.7-4.5 4.3c-.8.8-1.6.7-1.8-.5l.8-9.2L35 13.5c.8-.6-.1-.9-1-.4L12 26.4l-7.9-2.5c-1.8-.6-1.8-1.1 2.9-1.7Z"/></svg></span>Shpikelgram</div><button class="iconbtn" onclick="showSearch()" aria-label="Поиск">⌕</button><button class="iconbtn" onclick="openMenu()" aria-label="Меню">☰</button></div>
 <div class="view active" id="view-chats"><div class="searchwrap" id="searchbar"><div class="search">⌕ <input id="searchInput" placeholder="Поиск" oninput="renderChats()"><button class="iconbtn" onclick="hideSearch()">×</button></div></div><div class="folderbar"><button class="folder active" onclick="setFolder(this)">Все чаты</button><button class="folder" onclick="setFolder(this)">Личные</button><button class="folder" onclick="setFolder(this)">Группы</button><button class="folder" onclick="setFolder(this)">Каналы</button></div><div id="chatList"></div><button class="fab" onclick="newChat()" aria-label="Новое сообщение">✎</button></div>
