@@ -4,75 +4,7 @@ body.light{--bg:#fff;--panel:#fff;--text:#182533;--muted:#71808d;--line:#e4e9ed;
 @media(max-width:700px){.sidebar{width:100%;min-width:0}.main{position:absolute;inset:0;z-index:8;transform:translateX(100%);transition:transform .22s}.main.mobileopen{transform:translateX(0)}.empty,.account{display:none}.mobile-nav{height:62px;display:flex;justify-content:space-around;align-items:center;background:var(--panel);border-top:1px solid var(--line)}.mobile-nav button{height:48px;min-width:65px;border-radius:25px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;color:var(--muted);font-size:10px}.mobile-nav button.active{background:#263b50;color:#64b5ef}.back{display:grid!important}.screen{z-index:20}.drawer{z-index:35}.bubble{max-width:86%}}
 @media(min-width:701px){.back{display:none!important}}
 
-/* FaceGram-inspired polish pass for Shpikelgram */
-:root{--bg:#090a0d;--panel:#111318;--panel2:#1a1c22;--text:#f4f4f5;--muted:#858994;--blue:#c9ff36;--line:#23252b;--incoming:#1b1d23;--outgoing:#29351c}
-body{background:var(--bg);letter-spacing:.01em}
-.sidebar{background:var(--panel);border-right-color:#25272d}
-.sidehead{height:60px;padding:0 12px}
-.ib{color:#b4b8c0;transition:background .16s ease,color .16s ease,transform .16s ease}
-.ib:hover{background:#24262c;color:#d4ff4c}
-.search{background:#1b1d23;border:1px solid #25272d;color:#a6aab2}
-.search:focus-within{border-color:#637b2d;box-shadow:0 0 0 2px #c9ff3615}
-.folders{height:46px;border-bottom-color:#25272d}
-.folder{padding:0 15px;color:#8e929a}
-.folder.active{color:#d1ff44}
-.folder.active:after{background:#c9ff36;height:3px;border-radius:4px}
-.chatrow{height:74px;padding:8px 12px;transition:background .14s ease}
-.chatrow:hover{background:#1a1c22}
-.chatrow.sel{background:#20241a}
-.chatrow.sel .name{color:#d8ff64}
-.avatar{box-shadow:0 0 0 1px #ffffff10;}
-.unread{background:#c9ff36;color:#111;font-weight:700}
-.main,.messages{background-color:#090a0d!important}
-.messages{background-image:radial-gradient(#24262d55 .7px,transparent .7px);background-size:24px 24px;padding-top:16px;scroll-behavior:smooth}
-.chathead{background:#111318;border-bottom:1px solid #25272d}
-.chathead .ib:hover{background:#22252a}
-.status.online{color:#c9ff36}
-.bubble{box-shadow:0 1px 2px #0003;border:1px solid #292b31}
-.bubble.mine{background:#26321b;border-color:#374725}
-.foot{color:#9ba2a9}
-.composer{background:#111318;border-top:1px solid #25272d;padding:7px 10px;gap:7px}
-.compose{background:#1b1d23;border:1px solid #292b31}
-.compose textarea::placeholder{color:#858991}
-.send{background:#c9ff36;color:#10120b;box-shadow:0 2px 12px #c9ff3620;transition:transform .15s,filter .15s}
-.send:hover{filter:brightness(1.05);transform:scale(1.03)}
-.down{background:#22252a;color:#c9ff36}
-.screen{background:#090a0d}
-.screenhead{background:#111318;border-bottom:1px solid #25272d}
-.cover{background:radial-gradient(ellipse at 70% 30%,#303b1d 0,#141a12 45%,#0b0c0f 100%)}
-.cover:after{color:#c9ff3618}
-.profileavatar{background:#30381e;border-color:#090a0d;color:#d6ff4b}
-.profileactions button{background:#1b1d23;border:1px solid #292b31;transition:background .15s,border .15s}
-.profileactions button:hover{background:#252a1c;border-color:#526b2a}
-.data{background:#111318;border:1px solid #25272d}
-.datarow{border-color:#25272d}
-.tabs{border-color:#25272d}
-.tab.active{color:#d3ff4a}
-.tab.active:after{background:#c9ff36}
-.gift{background:#14161b;border-color:#282a30;border-radius:15px;transition:transform .16s ease,border-color .16s ease,background .16s ease}
-.gift:hover{transform:translateY(-2px);border-color:#647a2d;background:#191c16}
-.giftart{background:linear-gradient(140deg,#2c371e,#1b1d23);border:1px solid #30352a}
-.gift button{background:#c9ff36;color:#11140b;font-weight:700;border-radius:9px}
-.drawer{background:#111318;border-right:1px solid #282a30}
-.drawerhero{background:radial-gradient(ellipse at 80% 10%,#39451f,#16191c 60%,#111318)}
-.draweritem{transition:background .14s}
-.draweritem:hover{background:#20221b}
-.settingssection{color:#c9ff36}
-.settingicon{background:#25281d;color:#c9ff36}
-.setting{border-bottom:1px solid #202229}
-.setting:hover{background:#1a1c22}
-.ctx{background:#17191e;border-color:#30323a}
-.ctx button.item:hover{background:#292b31}
-.toast{background:#c9ff36;color:#111;font-weight:600;box-shadow:0 6px 24px #0006}
-.mobile-nav{background:#111318;border-top-color:#25272d}
-.mobile-nav button{color:#8e929a;transition:color .15s,background .15s}
-.mobile-nav button.active{background:#23271c;color:#c9ff36}
-body.light{--bg:#f4f5f2;--panel:#fff;--text:#161914;--muted:#757a72;--line:#e4e6e1;--incoming:#fff;--outgoing:#e7f3d7;--blue:#84ae19}
-body.light .main,body.light .messages{background-color:#e7eae4!important}
-body.light .search,body.light .compose{background:#f1f3ee;border-color:#e1e4dc}
-body.light .send,body.light .gift button{background:#a4d82a;color:#111}
-@media(max-width:700px){.sidehead{height:56px}.mobile-nav{height:64px;padding-bottom:env(safe-area-inset-bottom,0px)}.chathead{height:58px}.messages{padding:12px 10px}.bubble{max-width:88%;border-radius:16px 16px 16px 5px}.bubble.mine{border-radius:16px 16px 5px 16px}.chatrow{height:72px}.mobile-nav button.active{border-radius:16px}.profilebody{padding-left:14px;padding-right:14px}}
-</style></head><body><div class="app"><aside class="sidebar"><div class="sidehead"><button class="ib" onclick="toggleDrawer()"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button><label class="search"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg><input id="q" placeholder="Поиск" oninput="render()"></label><button class="ib" onclick="toast('Дополнительные действия')"><svg viewBox="0 0 24 24"><circle cx="12" cy="5" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="12" cy="19" r="1"/></svg></button></div><div class="folders"><button class="folder active" onclick="folder('all',this)">Все чаты</button><button class="folder" onclick="folder('personal',this)">Личные</button><button class="folder" onclick="folder('groups',this)">Группы</button><button class="folder" onclick="folder('channels',this)">Каналы</button></div><div class="list" id="list"></div><div class="account" onclick="openProfile()"><div class="avatar" id="miniAvatar" style="background:#7556a5">Я</div><b id="miniName">Мой профиль</b><span style="flex:1"></span><button class="ib" onclick="event.stopPropagation();logout()"><svg viewBox="0 0 24 24"><path d="M10 17l5-5-5-5M15 12H3M21 4v16"/></svg></button></div><nav class="mobile-nav"><button onclick="generic('Контакты')" data-nav="contacts"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="4"/><path d="M2 21a7 7 0 0 1 14 0M18 8v6m3-3h-6"/></svg>Контакты</button><button onclick="settings()" data-nav="settings"><svg viewBox="0 0 24 24"><path d="M4 5h16M4 12h16M4 19h16A19.8 19.8 0 0 1 3 5.2 2 2 0 0 1 5 3h3l2 5-2 2a16 16 0 0 0 6 6l2-2z"/></svg>Настройки</button><button class="active" onclick="closeScreen()" data-nav="chats"><svg viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 9 9 0 0 1-4-.9L3 21l1.5-4.2A8 8 0 0 1 3 11.5 8.5 8.5 0 0 1 12 3a8.5 8.5 0 0 1 9 8.5Z"/></svg>Чаты</button><button onclick="openProfile()" data-nav="profile"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Профиль</button></nav></aside>
+</style></head><body><div class="app"><aside class="sidebar"><div class="sidehead"><button class="ib" onclick="toggleDrawer()"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button><label class="search"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg><input id="q" placeholder="Поиск" oninput="render()"></label><button class="ib" onclick="toast('Дополнительные действия')"><svg viewBox="0 0 24 24"><circle cx="12" cy="5" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="12" cy="19" r="1"/></svg></button></div><div class="folders"><button class="folder active" onclick="folder('all',this)">Все чаты</button><button class="folder" onclick="folder('personal',this)">Личные</button><button class="folder" onclick="folder('groups',this)">Группы</button><button class="folder" onclick="folder('channels',this)">Каналы</button></div><div class="list" id="list"></div><div class="account" onclick="openProfile()"><div class="avatar" id="miniAvatar" style="background:#7556a5">Я</div><b id="miniName">Мой профиль</b><span style="flex:1"></span><button class="ib" onclick="event.stopPropagation();logout()"><svg viewBox="0 0 24 24"><path d="M10 17l5-5-5-5M15 12H3M21 4v16"/></svg></button></div><nav class="mobile-nav"><button onclick="generic('Контакты')" data-nav="contacts"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="4"/><path d="M2 21a7 7 0 0 1 14 0M18 8v6m3-3h-6"/></svg>Контакты</button><button onclick="generic('Звонки')" data-nav="calls"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 3 5.2 2 2 0 0 1 5 3h3l2 5-2 2a16 16 0 0 0 6 6l2-2z"/></svg>Звонки</button><button class="active" onclick="closeScreen()" data-nav="chats"><svg viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 9 9 0 0 1-4-.9L3 21l1.5-4.2A8 8 0 0 1 3 11.5 8.5 8.5 0 0 1 12 3a8.5 8.5 0 0 1 9 8.5Z"/></svg>Чаты</button><button onclick="openProfile()" data-nav="profile"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Профиль</button></nav></aside>
 <main class="main" id="main"><div class="empty" id="empty"><div class="emptylogo"><svg viewBox="0 0 24 24"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg></div>Выберите, кому хотели бы написать</div><section class="chat" id="chat"><header class="chathead"><button class="ib back" onclick="closeChat()"><svg viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></svg></button><div class="avatar" id="ha"></div><div class="headinfo" onclick="openProfile()"><div class="headname" id="hn"></div><div class="status" id="hs"></div></div><div class="actions"><button class="ib" onclick="toast('Поиск по переписке')"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg></button><button class="ib" onclick="toast('Звонки пока недоступны')"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 3 5.2 2 2 0 0 1 5 3h3l2 5-2 2a16 16 0 0 0 6 6l2-2z"/></svg></button><button class="ib" onclick="toast('Меню чата')"><svg viewBox="0 0 24 24"><circle cx="12" cy="5" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="12" cy="19" r="1"/></svg></button></div></header><div class="messages" id="messages"></div><button class="down" id="down" onclick="scrollBottom()">↓</button><div class="composer"><button class="ib" onclick="toast('Вложения: фото, файл, геопозиция')"><svg viewBox="0 0 24 24"><path d="m21 11.5-8.5 8.5a5 5 0 0 1-7-7L14 4a3.5 3.5 0 0 1 5 5l-9 9a2 2 0 0 1-3-3l8-8"/></svg></button><div class="compose"><textarea id="msg" rows="1" placeholder="Сообщение" onkeydown="enterSend(event)"></textarea></div><button class="ib" onclick="toast('Голосовая запись — заглушка')"><svg viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="13" rx="3"/><path d="M5 10v2a7 7 0 0 0 14 0v-2M12 19v3"/></svg></button><button class="send" onclick="send()"><svg viewBox="0 0 24 24"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg></button></div></section></main>
 <section class="screen" id="profile"><header class="screenhead"><button class="ib" onclick="closeScreen()">‹</button><b>Профиль</b><span style="flex:1"></span><button class="ib" onclick="editProfile()">✎</button></header><div class="cover"></div><div class="profilebody"><div class="profileavatar" id="pa">Я</div><div class="profilename" id="pn">Мой профиль</div><div class="profileusername" id="pu">@username</div><div style="color:#55c98b;font-size:12px;margin-top:5px">● в сети</div><div class="profileactions"><button onclick="toast('Выбор фото — подключим')">Выбрать фото</button><button onclick="editProfile()">Изменить</button><button onclick="settings()">Настройки</button></div><div class="data" id="pdata"></div><div class="tabs"><button class="tab active" onclick="profileTab('posts',this)">Публикации</button><button class="tab" onclick="profileTab('gifts',this)">Подарки</button><button class="tab" onclick="profileTab('archive',this)">Архив</button></div><div id="ptab"></div></div></section>
 <section class="screen" id="settings"><header class="screenhead"><button class="ib" onclick="closeScreen()">‹</button><b>Настройки</b></header><div id="settingsbody" style="max-width:720px;width:100%;margin:auto"></div></section><section class="screen" id="generic"><header class="screenhead"><button class="ib" onclick="closeScreen()">‹</button><b id="gt">Контакты</b></header><div id="gc"></div></section>
